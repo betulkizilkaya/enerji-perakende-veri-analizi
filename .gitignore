@@ -179,3 +179,22 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Raw and sensitive data
+data/*.xlsx
+data/*.xls
+data/*.csv
+
+# Colab temporary files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Local environment
+.env
+.venv/
+venv/
+
+# Operating system files
+.DS_Store
+Thumbs.db

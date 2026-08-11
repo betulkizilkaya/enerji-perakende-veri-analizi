@@ -63,7 +63,7 @@ enerji-perakende-veri-analizi/
     │
     └── tables/
         └── hesap_sinifi_istatistikleri.csv
-````
+```
 
 ## Notebook İçerikleri
 

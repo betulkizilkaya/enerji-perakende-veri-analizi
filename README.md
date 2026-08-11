@@ -198,7 +198,7 @@ Analiz sırasında oluşturulan temel grafikler ve özet tablolar `outputs/` kla
 Gerekli kütüphaneleri yüklemek için:
 
 ```bash
-    pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 
 ## Çalıştırma
@@ -206,7 +206,7 @@ Gerekli kütüphaneleri yüklemek için:
 1. Repoyu klonlayın:
 
 ```bash
-    git clone https://github.com/betulkizilkaya/enerji-perakende-veri-analizi.git
+git clone https://github.com/betulkizilkaya/enerji-perakende-veri-analizi.git
 ```
 
 2. Analizde kullanılan `elektrik_veri_hashed.xlsx` dosyasını Google Colab oturumuna manuel olarak yükleyin.

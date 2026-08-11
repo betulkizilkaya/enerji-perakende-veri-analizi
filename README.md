@@ -1,4 +1,3 @@
-````markdown
 # Enerji Perakende Veri Analizi
 
 Bu proje, **ACV İTÜ SEM İleri Veri Analitiği Eğitimi** kapsamında hazırlanan ikinci case study çalışmasıdır.
